@@ -3,6 +3,7 @@
   max-width: var(--layout-app-max-width);
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
 }
 
 h2 {
@@ -54,8 +55,9 @@ ul {
 }
 
 .toggleBtn {
-  margin-block-start: var(--spacing-250);
-  padding: 0;
+  margin-block-start: var(--spacing-150);
+  min-height: 44px;
+  padding-inline: 2px;
   border: none;
   background: none;
   font-weight: 600;

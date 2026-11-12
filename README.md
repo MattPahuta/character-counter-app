@@ -115,8 +115,3 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 - Website - [Matt Pahuta](https://www.mattpahuta.dev)
 - Frontend Mentor - [@mattpahuta](https://www.frontendmentor.io/profile/MattPahuta)
 - LinkedIn - [Matt Pahuta](www.linkedin.com/in/mattpahuta)
-
-
-
-## Acknowledgments
-
