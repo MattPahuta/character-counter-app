@@ -17,16 +17,14 @@ import {
 } from "./utils/textUtils";
 
 function App() {
-  // state variables
   const [theme, setTheme] = useState(() => {
-    return document.documentElement.dataset.theme || "light"
-  })
+    return document.documentElement.dataset.theme || "light";
+  });
   const [text, setText] = useState("");
   const [excludeSpaces, setExcludeSpaces] = useState(false);
   const [hasCharacterLimit, setHasCharacterLimit] = useState(false);
   const [characterLimit, setCharacterLimit] = useState("");
 
-  // theme toggle handler
   function handleThemeToggle() {
     const nextTheme = theme === "light" ? "dark" : "light";
 
@@ -36,11 +34,10 @@ function App() {
     setTheme(nextTheme);
   }
 
-  // state change handler
   function handleTextChange(event) {
     setText(event.target.value);
   }
-  // derived values from state
+
   const characterCount = countCharacters(text, excludeSpaces);
   const wordCount = countWords(text);
   const sentenceCount = countSentences(text);
@@ -54,7 +51,6 @@ function App() {
     ? characterCount - Number(characterLimit)
     : 0;
 
-  // handlers
   function handleExcludeSpacesChange(event) {
     setExcludeSpaces(event.target.checked);
   }
