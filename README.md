@@ -1,6 +1,6 @@
 # Character Counter app
 
-A responsive, accessible-first character counter built with **React 19**, **Vite**, and **CSS Modules**. Analyze text in real time with detailed character, word, and sentence statistics, estimated reading time, and a visual breakdown of letter frequency.
+A responsive, accessible-first character counter built with **React 19**, **TypeScript**, **Vite**, and **CSS Modules**. Analyze text in real time with detailed character, word, and sentence statistics, estimated reading time, and a visual breakdown of letter frequency.
 
 The application features configurable character counting, optional character limits with contextual warnings, expandable letter-density visualizations, and a persistent light/dark theme.
 
