@@ -53,16 +53,14 @@ export interface LetterDensityItem {
   percentage: number;
 }
 
-// counting letters only (no spaces, numbers, or punctuation)
-// normalizing each character to uppercase for consistency
 /**
+ * counting letters only (no spaces, numbers, or punctuation)
+ * normalizing each character to uppercase for consistency
  * produces data like:
  * [
  *  { letter: "E", count: 40, percentage: 16.6 },
  *  { letter: "T", count: 30, percentage: 12.5 },
  *  { letter: "A", count: 20, percentage: 8.3 },
- *  ...
- *  { letter: "Z", count: 0, percentage: 0 }
  * ]
  */
 export function calculateLetterDensity(
@@ -73,7 +71,6 @@ export function calculateLetterDensity(
   if (letters.length === 0) {
     return [];
   }
-
   const frequency: Record<string, number> = {};
 
   letters.forEach((letter) => {

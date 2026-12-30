@@ -1,8 +1,19 @@
 import styles from "./LimitWarning.module.css";
 
-function LimitWarning({ characterLimit, charactersOverLimit }) {
+interface LimitWarningProps {
+  characterLimit: string;
+  charactersOverLimit: number;
+}
+
+function LimitWarning({
+  characterLimit,
+  charactersOverLimit,
+}: LimitWarningProps) {
   return (
-    <div className={styles.warningWrapper} role="alert" aria-live="polite">
+    <div
+      className={styles.warningWrapper}
+      role="alert"
+      aria-live="polite">
       <svg
         aria-hidden="true"
         focusable="false"
@@ -17,7 +28,8 @@ function LimitWarning({ characterLimit, charactersOverLimit }) {
         />
       </svg>
       <p className={styles.warningMessage}>
-        Limit reached! Your text exceeds {characterLimit} characters by {charactersOverLimit}.
+        Limit reached! Your text exceeds {characterLimit} characters
+        by {charactersOverLimit}.
       </p>
     </div>
   );

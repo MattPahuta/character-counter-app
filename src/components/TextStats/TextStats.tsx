@@ -1,6 +1,12 @@
 import styles from "./TextStats.module.css";
 
-function TextStats( { characterCount, wordCount, sentenceCount }) {
+interface TextStatsProps {
+  characterCount: number;
+  wordCount: number;
+  sentenceCount: number;
+}
+
+function TextStats( { characterCount, wordCount, sentenceCount }: TextStatsProps ) {
   return (
     <section className={styles.statsWrapper}>
       <div className={`${styles.statBox} ${styles.characterCount}`}>
