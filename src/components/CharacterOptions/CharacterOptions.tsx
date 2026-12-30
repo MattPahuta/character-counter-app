@@ -1,4 +1,21 @@
 import styles from "./CharacterOptions.module.css";
+import type { ChangeEvent } from "react";
+
+interface CharacterOptionsProps {
+  excludeSpaces: boolean;
+  onExcludeSpacesChange: (
+    event: ChangeEvent<HTMLInputElement>,
+  ) => void;
+  hasCharacterLimit: boolean;
+  onCharacterLimitToggle: (
+    event: ChangeEvent<HTMLInputElement>,
+  ) => void;
+  characterLimit: string;
+  onCharacterLimitChange: (
+    event: ChangeEvent<HTMLInputElement>,
+  ) => void;
+  readingTime: string;
+}
 
 function CharacterOptions({
   excludeSpaces,
@@ -7,11 +24,8 @@ function CharacterOptions({
   onCharacterLimitToggle,
   characterLimit,
   onCharacterLimitChange,
-  readingTime
-}) {
-
-  console.log(`Reading time: ${readingTime}`)
-
+  readingTime,
+}: CharacterOptionsProps) {
   return (
     <div className={styles.controlBarWrapper}>
       <div className={styles.optionsWrapper}>
