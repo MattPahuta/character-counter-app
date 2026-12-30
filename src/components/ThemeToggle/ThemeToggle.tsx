@@ -1,4 +1,5 @@
 import styles from "./ThemeToggle.module.css";
+import type { Theme } from "../../types";
 
 const sunIcon = (
   <svg
@@ -52,7 +53,12 @@ const moonIcon = (
   </svg>
 );
 
-function ThemeToggle({ theme, onToggle }) {
+interface ThemeToggleProps {
+  theme: Theme;
+  onToggle: () => void;
+}
+
+function ThemeToggle({ theme, onToggle }: ThemeToggleProps) {
   const nextTheme = theme === "light" ? "dark" : "light";
 
   return (

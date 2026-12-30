@@ -3,7 +3,14 @@ import logoDark from "../../assets/images/logo-dark-theme.svg";
 import ThemeToggle from "../ThemeToggle/ThemeToggle";
 import styles from "./Header.module.css";
 
-function Header({ theme, onToggle }) {
+import type { Theme } from "../../types";
+
+interface HeaderProps {
+  theme: Theme;
+  onToggle: () => void;
+}
+
+function Header({ theme, onToggle }: HeaderProps) {
   return (
     <header className={styles.header}>
       <div className={styles.wrapper}>
