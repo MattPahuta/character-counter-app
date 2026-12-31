@@ -1,5 +1,6 @@
 import { useState } from "react";
 import styles from "./LetterDensity.module.css";
+import type { LetterDensityItem } from "../../types.ts";
 
 function ChevronUp() {
   return (
@@ -41,7 +42,11 @@ function ChevronDown() {
   );
 }
 
-function LetterDensity({ density }) {
+function LetterDensity({
+  density,
+}: {
+  density: LetterDensityItem[];
+}) {
   const [isExpanded, setIsExpanded] = useState(false);
 
   if (density.length === 0) {

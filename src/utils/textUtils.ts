@@ -1,3 +1,5 @@
+import type { LetterDensityItem } from "../types.ts";
+
 export function countCharacters(
   text: string,
   excludeSpaces: boolean = false,
@@ -45,12 +47,6 @@ export function calculateReadingTime(text: string): string {
   }
 
   return `${Math.ceil(minutes)} ${Math.ceil(minutes) === 1 ? "minute" : "minutes"}`;
-}
-
-export interface LetterDensityItem {
-  letter: string;
-  count: number;
-  percentage: number;
 }
 
 /**
